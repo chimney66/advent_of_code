@@ -48,11 +48,17 @@ string zoradenie(const string& program, const string& zastavky) {
     }
     return opravene;
 }
-
-int main() {
+void uloha2() {
     string program, opravene = "", zastavky = "roygbv";
     getline(cin,program);
     opravene = zoradenie(program, "roygbv");
     uloha1(opravene);
+}
+
+int main() {
+    string program;
+    getline(cin, program);
+    uloha1(program);
+    uloha2();
     return 0;
 }
